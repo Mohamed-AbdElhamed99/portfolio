@@ -1,0 +1,18 @@
+.journey-timeline {
+    background-color: red;
+    max-height: 320px;      /* adjust to match left column height */
+    overflow-y: auto;
+    padding-right: 10px;    /* room for scrollbar */
+}
+
+/* optional: nicer scrollbar */
+.journey-timeline::-webkit-scrollbar {
+    width: 6px;
+}
+.journey-timeline::-webkit-scrollbar-thumb {
+    background: rgba(0, 0, 0, 0.2);
+    border-radius: 3px;
+}
+.journey-timeline::-webkit-scrollbar-track {
+    background: transparent;
+}

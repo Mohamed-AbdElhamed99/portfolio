@@ -1,0 +1,453 @@
+{
+  "Files": [
+    {
+      "Id": "D:\\C#\\1\\Portfolio\\src\\Portfolio.Public\\obj\\Debug\\net10.0\\scopedcss\\projectbundle\\Portfolio.Public.bundle.scp.css",
+      "PackagePath": "staticwebassets\\Portfolio.Public.ojiac5ft9b.bundle.scp.css"
+    },
+    {
+      "Id": "D:\\C#\\1\\Portfolio\\src\\Portfolio.Public\\wwwroot\\assets\\css\\main.css",
+      "PackagePath": "staticwebassets\\assets\\css\\main.css"
+    },
+    {
+      "Id": "D:\\C#\\1\\Portfolio\\src\\Portfolio.Public\\wwwroot\\assets\\img\\apple-touch-icon.png",
+      "PackagePath": "staticwebassets\\assets\\img\\apple-touch-icon.png"
+    },
+    {
+      "Id": "D:\\C#\\1\\Portfolio\\src\\Portfolio.Public\\wwwroot\\assets\\img\\bg\\abstract-bg-1.webp",
+      "PackagePath": "staticwebassets\\assets\\img\\bg\\abstract-bg-1.webp"
+    },
+    {
+      "Id": "D:\\C#\\1\\Portfolio\\src\\Portfolio.Public\\wwwroot\\assets\\img\\favicon.png",
+      "PackagePath": "staticwebassets\\assets\\img\\favicon.png"
+    },
+    {
+      "Id": "D:\\C#\\1\\Portfolio\\src\\Portfolio.Public\\wwwroot\\assets\\img\\logo.webp",
+      "PackagePath": "staticwebassets\\assets\\img\\logo.webp"
+    },
+    {
+      "Id": "D:\\C#\\1\\Portfolio\\src\\Portfolio.Public\\wwwroot\\assets\\img\\misc\\signature-1.webp",
+      "PackagePath": "staticwebassets\\assets\\img\\misc\\signature-1.webp"
+    },
+    {
+      "Id": "D:\\C#\\1\\Portfolio\\src\\Portfolio.Public\\wwwroot\\assets\\img\\misc\\signature_mohamed_abdelhamed.png",
+      "PackagePath": "staticwebassets\\assets\\img\\misc\\signature_mohamed_abdelhamed.png"
+    },
+    {
+      "Id": "D:\\C#\\1\\Portfolio\\src\\Portfolio.Public\\wwwroot\\assets\\img\\person\\person-f-1.webp",
+      "PackagePath": "staticwebassets\\assets\\img\\person\\person-f-1.webp"
+    },
+    {
+      "Id": "D:\\C#\\1\\Portfolio\\src\\Portfolio.Public\\wwwroot\\assets\\img\\person\\person-f-3.webp",
+      "PackagePath": "staticwebassets\\assets\\img\\person\\person-f-3.webp"
+    },
+    {
+      "Id": "D:\\C#\\1\\Portfolio\\src\\Portfolio.Public\\wwwroot\\assets\\img\\person\\person-m-2.webp",
+      "PackagePath": "staticwebassets\\assets\\img\\person\\person-m-2.webp"
+    },
+    {
+      "Id": "D:\\C#\\1\\Portfolio\\src\\Portfolio.Public\\wwwroot\\assets\\img\\person\\person-m-4.webp",
+      "PackagePath": "staticwebassets\\assets\\img\\person\\person-m-4.webp"
+    },
+    {
+      "Id": "D:\\C#\\1\\Portfolio\\src\\Portfolio.Public\\wwwroot\\assets\\img\\portfolio\\portfolio-1.webp",
+      "PackagePath": "staticwebassets\\assets\\img\\portfolio\\portfolio-1.webp"
+    },
+    {
+      "Id": "D:\\C#\\1\\Portfolio\\src\\Portfolio.Public\\wwwroot\\assets\\img\\portfolio\\portfolio-10.webp",
+      "PackagePath": "staticwebassets\\assets\\img\\portfolio\\portfolio-10.webp"
+    },
+    {
+      "Id": "D:\\C#\\1\\Portfolio\\src\\Portfolio.Public\\wwwroot\\assets\\img\\portfolio\\portfolio-11.webp",
+      "PackagePath": "staticwebassets\\assets\\img\\portfolio\\portfolio-11.webp"
+    },
+    {
+      "Id": "D:\\C#\\1\\Portfolio\\src\\Portfolio.Public\\wwwroot\\assets\\img\\portfolio\\portfolio-12.webp",
+      "PackagePath": "staticwebassets\\assets\\img\\portfolio\\portfolio-12.webp"
+    },
+    {
+      "Id": "D:\\C#\\1\\Portfolio\\src\\Portfolio.Public\\wwwroot\\assets\\img\\portfolio\\portfolio-2.webp",
+      "PackagePath": "staticwebassets\\assets\\img\\portfolio\\portfolio-2.webp"
+    },
+    {
+      "Id": "D:\\C#\\1\\Portfolio\\src\\Portfolio.Public\\wwwroot\\assets\\img\\portfolio\\portfolio-4.webp",
+      "PackagePath": "staticwebassets\\assets\\img\\portfolio\\portfolio-4.webp"
+    },
+    {
+      "Id": "D:\\C#\\1\\Portfolio\\src\\Portfolio.Public\\wwwroot\\assets\\img\\portfolio\\portfolio-5.webp",
+      "PackagePath": "staticwebassets\\assets\\img\\portfolio\\portfolio-5.webp"
+    },
+    {
+      "Id": "D:\\C#\\1\\Portfolio\\src\\Portfolio.Public\\wwwroot\\assets\\img\\portfolio\\portfolio-6.webp",
+      "PackagePath": "staticwebassets\\assets\\img\\portfolio\\portfolio-6.webp"
+    },
+    {
+      "Id": "D:\\C#\\1\\Portfolio\\src\\Portfolio.Public\\wwwroot\\assets\\img\\portfolio\\portfolio-7.webp",
+      "PackagePath": "staticwebassets\\assets\\img\\portfolio\\portfolio-7.webp"
+    },
+    {
+      "Id": "D:\\C#\\1\\Portfolio\\src\\Portfolio.Public\\wwwroot\\assets\\img\\portfolio\\portfolio-8.webp",
+      "PackagePath": "staticwebassets\\assets\\img\\portfolio\\portfolio-8.webp"
+    },
+    {
+      "Id": "D:\\C#\\1\\Portfolio\\src\\Portfolio.Public\\wwwroot\\assets\\img\\profile\\profile-image.jpg",
+      "PackagePath": "staticwebassets\\assets\\img\\profile\\profile-image.jpg"
+    },
+    {
+      "Id": "D:\\C#\\1\\Portfolio\\src\\Portfolio.Public\\wwwroot\\assets\\img\\profile\\profile-square-1.webp",
+      "PackagePath": "staticwebassets\\assets\\img\\profile\\profile-square-1.webp"
+    },
+    {
+      "Id": "D:\\C#\\1\\Portfolio\\src\\Portfolio.Public\\wwwroot\\assets\\img\\services\\services-11.webp",
+      "PackagePath": "staticwebassets\\assets\\img\\services\\services-11.webp"
+    },
+    {
+      "Id": "D:\\C#\\1\\Portfolio\\src\\Portfolio.Public\\wwwroot\\assets\\img\\services\\services-2.webp",
+      "PackagePath": "staticwebassets\\assets\\img\\services\\services-2.webp"
+    },
+    {
+      "Id": "D:\\C#\\1\\Portfolio\\src\\Portfolio.Public\\wwwroot\\assets\\img\\services\\services-7.webp",
+      "PackagePath": "staticwebassets\\assets\\img\\services\\services-7.webp"
+    },
+    {
+      "Id": "D:\\C#\\1\\Portfolio\\src\\Portfolio.Public\\wwwroot\\assets\\img\\services\\services-8.webp",
+      "PackagePath": "staticwebassets\\assets\\img\\services\\services-8.webp"
+    },
+    {
+      "Id": "D:\\C#\\1\\Portfolio\\src\\Portfolio.Public\\wwwroot\\assets\\scss\\Readme.txt",
+      "PackagePath": "staticwebassets\\assets\\scss\\Readme.txt"
+    },
+    {
+      "Id": "D:\\C#\\1\\Portfolio\\src\\Portfolio.Public\\wwwroot\\assets\\vendor\\aos\\aos.cjs.js",
+      "PackagePath": "staticwebassets\\assets\\vendor\\aos\\aos.cjs.js"
+    },
+    {
+      "Id": "D:\\C#\\1\\Portfolio\\src\\Portfolio.Public\\wwwroot\\assets\\vendor\\aos\\aos.css",
+      "PackagePath": "staticwebassets\\assets\\vendor\\aos\\aos.css"
+    },
+    {
+      "Id": "D:\\C#\\1\\Portfolio\\src\\Portfolio.Public\\wwwroot\\assets\\vendor\\aos\\aos.esm.js",
+      "PackagePath": "staticwebassets\\assets\\vendor\\aos\\aos.esm.js"
+    },
+    {
+      "Id": "D:\\C#\\1\\Portfolio\\src\\Portfolio.Public\\wwwroot\\assets\\vendor\\aos\\aos.js",
+      "PackagePath": "staticwebassets\\assets\\vendor\\aos\\aos.js"
+    },
+    {
+      "Id": "D:\\C#\\1\\Portfolio\\src\\Portfolio.Public\\wwwroot\\assets\\vendor\\aos\\aos.js.map",
+      "PackagePath": "staticwebassets\\assets\\vendor\\aos\\aos.js.map"
+    },
+    {
+      "Id": "D:\\C#\\1\\Portfolio\\src\\Portfolio.Public\\wwwroot\\assets\\vendor\\bootstrap-icons\\bootstrap-icons.css",
+      "PackagePath": "staticwebassets\\assets\\vendor\\bootstrap-icons\\bootstrap-icons.css"
+    },
+    {
+      "Id": "D:\\C#\\1\\Portfolio\\src\\Portfolio.Public\\wwwroot\\assets\\vendor\\bootstrap-icons\\bootstrap-icons.json",
+      "PackagePath": "staticwebassets\\assets\\vendor\\bootstrap-icons\\bootstrap-icons.json"
+    },
+    {
+      "Id": "D:\\C#\\1\\Portfolio\\src\\Portfolio.Public\\wwwroot\\assets\\vendor\\bootstrap-icons\\bootstrap-icons.min.css",
+      "PackagePath": "staticwebassets\\assets\\vendor\\bootstrap-icons\\bootstrap-icons.min.css"
+    },
+    {
+      "Id": "D:\\C#\\1\\Portfolio\\src\\Portfolio.Public\\wwwroot\\assets\\vendor\\bootstrap-icons\\bootstrap-icons.scss",
+      "PackagePath": "staticwebassets\\assets\\vendor\\bootstrap-icons\\bootstrap-icons.scss"
+    },
+    {
+      "Id": "D:\\C#\\1\\Portfolio\\src\\Portfolio.Public\\wwwroot\\assets\\vendor\\bootstrap-icons\\fonts\\bootstrap-icons.woff",
+      "PackagePath": "staticwebassets\\assets\\vendor\\bootstrap-icons\\fonts\\bootstrap-icons.woff"
+    },
+    {
+      "Id": "D:\\C#\\1\\Portfolio\\src\\Portfolio.Public\\wwwroot\\assets\\vendor\\bootstrap-icons\\fonts\\bootstrap-icons.woff2",
+      "PackagePath": "staticwebassets\\assets\\vendor\\bootstrap-icons\\fonts\\bootstrap-icons.woff2"
+    },
+    {
+      "Id": "D:\\C#\\1\\Portfolio\\src\\Portfolio.Public\\wwwroot\\assets\\vendor\\bootstrap\\css\\bootstrap-grid.css",
+      "PackagePath": "staticwebassets\\assets\\vendor\\bootstrap\\css\\bootstrap-grid.css"
+    },
+    {
+      "Id": "D:\\C#\\1\\Portfolio\\src\\Portfolio.Public\\wwwroot\\assets\\vendor\\bootstrap\\css\\bootstrap-grid.css.map",
+      "PackagePath": "staticwebassets\\assets\\vendor\\bootstrap\\css\\bootstrap-grid.css.map"
+    },
+    {
+      "Id": "D:\\C#\\1\\Portfolio\\src\\Portfolio.Public\\wwwroot\\assets\\vendor\\bootstrap\\css\\bootstrap-grid.min.css",
+      "PackagePath": "staticwebassets\\assets\\vendor\\bootstrap\\css\\bootstrap-grid.min.css"
+    },
+    {
+      "Id": "D:\\C#\\1\\Portfolio\\src\\Portfolio.Public\\wwwroot\\assets\\vendor\\bootstrap\\css\\bootstrap-grid.min.css.map",
+      "PackagePath": "staticwebassets\\assets\\vendor\\bootstrap\\css\\bootstrap-grid.min.css.map"
+    },
+    {
+      "Id": "D:\\C#\\1\\Portfolio\\src\\Portfolio.Public\\wwwroot\\assets\\vendor\\bootstrap\\css\\bootstrap-grid.rtl.css",
+      "PackagePath": "staticwebassets\\assets\\vendor\\bootstrap\\css\\bootstrap-grid.rtl.css"
+    },
+    {
+      "Id": "D:\\C#\\1\\Portfolio\\src\\Portfolio.Public\\wwwroot\\assets\\vendor\\bootstrap\\css\\bootstrap-grid.rtl.css.map",
+      "PackagePath": "staticwebassets\\assets\\vendor\\bootstrap\\css\\bootstrap-grid.rtl.css.map"
+    },
+    {
+      "Id": "D:\\C#\\1\\Portfolio\\src\\Portfolio.Public\\wwwroot\\assets\\vendor\\bootstrap\\css\\bootstrap-grid.rtl.min.css",
+      "PackagePath": "staticwebassets\\assets\\vendor\\bootstrap\\css\\bootstrap-grid.rtl.min.css"
+    },
+    {
+      "Id": "D:\\C#\\1\\Portfolio\\src\\Portfolio.Public\\wwwroot\\assets\\vendor\\bootstrap\\css\\bootstrap-grid.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\assets\\vendor\\bootstrap\\css\\bootstrap-grid.rtl.min.css.map"
+    },
+    {
+      "Id": "D:\\C#\\1\\Portfolio\\src\\Portfolio.Public\\wwwroot\\assets\\vendor\\bootstrap\\css\\bootstrap-reboot.css",
+      "PackagePath": "staticwebassets\\assets\\vendor\\bootstrap\\css\\bootstrap-reboot.css"
+    },
+    {
+      "Id": "D:\\C#\\1\\Portfolio\\src\\Portfolio.Public\\wwwroot\\assets\\vendor\\bootstrap\\css\\bootstrap-reboot.css.map",
+      "PackagePath": "staticwebassets\\assets\\vendor\\bootstrap\\css\\bootstrap-reboot.css.map"
+    },
+    {
+      "Id": "D:\\C#\\1\\Portfolio\\src\\Portfolio.Public\\wwwroot\\assets\\vendor\\bootstrap\\css\\bootstrap-reboot.min.css",
+      "PackagePath": "staticwebassets\\assets\\vendor\\bootstrap\\css\\bootstrap-reboot.min.css"
+    },
+    {
+      "Id": "D:\\C#\\1\\Portfolio\\src\\Portfolio.Public\\wwwroot\\assets\\vendor\\bootstrap\\css\\bootstrap-reboot.min.css.map",
+      "PackagePath": "staticwebassets\\assets\\vendor\\bootstrap\\css\\bootstrap-reboot.min.css.map"
+    },
+    {
+      "Id": "D:\\C#\\1\\Portfolio\\src\\Portfolio.Public\\wwwroot\\assets\\vendor\\bootstrap\\css\\bootstrap-reboot.rtl.css",
+      "PackagePath": "staticwebassets\\assets\\vendor\\bootstrap\\css\\bootstrap-reboot.rtl.css"
+    },
+    {
+      "Id": "D:\\C#\\1\\Portfolio\\src\\Portfolio.Public\\wwwroot\\assets\\vendor\\bootstrap\\css\\bootstrap-reboot.rtl.css.map",
+      "PackagePath": "staticwebassets\\assets\\vendor\\bootstrap\\css\\bootstrap-reboot.rtl.css.map"
+    },
+    {
+      "Id": "D:\\C#\\1\\Portfolio\\src\\Portfolio.Public\\wwwroot\\assets\\vendor\\bootstrap\\css\\bootstrap-reboot.rtl.min.css",
+      "PackagePath": "staticwebassets\\assets\\vendor\\bootstrap\\css\\bootstrap-reboot.rtl.min.css"
+    },
+    {
+      "Id": "D:\\C#\\1\\Portfolio\\src\\Portfolio.Public\\wwwroot\\assets\\vendor\\bootstrap\\css\\bootstrap-reboot.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\assets\\vendor\\bootstrap\\css\\bootstrap-reboot.rtl.min.css.map"
+    },
+    {
+      "Id": "D:\\C#\\1\\Portfolio\\src\\Portfolio.Public\\wwwroot\\assets\\vendor\\bootstrap\\css\\bootstrap-utilities.css",
+      "PackagePath": "staticwebassets\\assets\\vendor\\bootstrap\\css\\bootstrap-utilities.css"
+    },
+    {
+      "Id": "D:\\C#\\1\\Portfolio\\src\\Portfolio.Public\\wwwroot\\assets\\vendor\\bootstrap\\css\\bootstrap-utilities.css.map",
+      "PackagePath": "staticwebassets\\assets\\vendor\\bootstrap\\css\\bootstrap-utilities.css.map"
+    },
+    {
+      "Id": "D:\\C#\\1\\Portfolio\\src\\Portfolio.Public\\wwwroot\\assets\\vendor\\bootstrap\\css\\bootstrap-utilities.min.css",
+      "PackagePath": "staticwebassets\\assets\\vendor\\bootstrap\\css\\bootstrap-utilities.min.css"
+    },
+    {
+      "Id": "D:\\C#\\1\\Portfolio\\src\\Portfolio.Public\\wwwroot\\assets\\vendor\\bootstrap\\css\\bootstrap-utilities.min.css.map",
+      "PackagePath": "staticwebassets\\assets\\vendor\\bootstrap\\css\\bootstrap-utilities.min.css.map"
+    },
+    {
+      "Id": "D:\\C#\\1\\Portfolio\\src\\Portfolio.Public\\wwwroot\\assets\\vendor\\bootstrap\\css\\bootstrap-utilities.rtl.css",
+      "PackagePath": "staticwebassets\\assets\\vendor\\bootstrap\\css\\bootstrap-utilities.rtl.css"
+    },
+    {
+      "Id": "D:\\C#\\1\\Portfolio\\src\\Portfolio.Public\\wwwroot\\assets\\vendor\\bootstrap\\css\\bootstrap-utilities.rtl.css.map",
+      "PackagePath": "staticwebassets\\assets\\vendor\\bootstrap\\css\\bootstrap-utilities.rtl.css.map"
+    },
+    {
+      "Id": "D:\\C#\\1\\Portfolio\\src\\Portfolio.Public\\wwwroot\\assets\\vendor\\bootstrap\\css\\bootstrap-utilities.rtl.min.css",
+      "PackagePath": "staticwebassets\\assets\\vendor\\bootstrap\\css\\bootstrap-utilities.rtl.min.css"
+    },
+    {
+      "Id": "D:\\C#\\1\\Portfolio\\src\\Portfolio.Public\\wwwroot\\assets\\vendor\\bootstrap\\css\\bootstrap-utilities.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\assets\\vendor\\bootstrap\\css\\bootstrap-utilities.rtl.min.css.map"
+    },
+    {
+      "Id": "D:\\C#\\1\\Portfolio\\src\\Portfolio.Public\\wwwroot\\assets\\vendor\\bootstrap\\css\\bootstrap.css",
+      "PackagePath": "staticwebassets\\assets\\vendor\\bootstrap\\css\\bootstrap.css"
+    },
+    {
+      "Id": "D:\\C#\\1\\Portfolio\\src\\Portfolio.Public\\wwwroot\\assets\\vendor\\bootstrap\\css\\bootstrap.css.map",
+      "PackagePath": "staticwebassets\\assets\\vendor\\bootstrap\\css\\bootstrap.css.map"
+    },
+    {
+      "Id": "D:\\C#\\1\\Portfolio\\src\\Portfolio.Public\\wwwroot\\assets\\vendor\\bootstrap\\css\\bootstrap.min.css",
+      "PackagePath": "staticwebassets\\assets\\vendor\\bootstrap\\css\\bootstrap.min.css"
+    },
+    {
+      "Id": "D:\\C#\\1\\Portfolio\\src\\Portfolio.Public\\wwwroot\\assets\\vendor\\bootstrap\\css\\bootstrap.min.css.map",
+      "PackagePath": "staticwebassets\\assets\\vendor\\bootstrap\\css\\bootstrap.min.css.map"
+    },
+    {
+      "Id": "D:\\C#\\1\\Portfolio\\src\\Portfolio.Public\\wwwroot\\assets\\vendor\\bootstrap\\css\\bootstrap.rtl.css",
+      "PackagePath": "staticwebassets\\assets\\vendor\\bootstrap\\css\\bootstrap.rtl.css"
+    },
+    {
+      "Id": "D:\\C#\\1\\Portfolio\\src\\Portfolio.Public\\wwwroot\\assets\\vendor\\bootstrap\\css\\bootstrap.rtl.css.map",
+      "PackagePath": "staticwebassets\\assets\\vendor\\bootstrap\\css\\bootstrap.rtl.css.map"
+    },
+    {
+      "Id": "D:\\C#\\1\\Portfolio\\src\\Portfolio.Public\\wwwroot\\assets\\vendor\\bootstrap\\css\\bootstrap.rtl.min.css",
+      "PackagePath": "staticwebassets\\assets\\vendor\\bootstrap\\css\\bootstrap.rtl.min.css"
+    },
+    {
+      "Id": "D:\\C#\\1\\Portfolio\\src\\Portfolio.Public\\wwwroot\\assets\\vendor\\bootstrap\\css\\bootstrap.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\assets\\vendor\\bootstrap\\css\\bootstrap.rtl.min.css.map"
+    },
+    {
+      "Id": "D:\\C#\\1\\Portfolio\\src\\Portfolio.Public\\wwwroot\\assets\\vendor\\bootstrap\\js\\bootstrap.bundle.js",
+      "PackagePath": "staticwebassets\\assets\\vendor\\bootstrap\\js\\bootstrap.bundle.js"
+    },
+    {
+      "Id": "D:\\C#\\1\\Portfolio\\src\\Portfolio.Public\\wwwroot\\assets\\vendor\\bootstrap\\js\\bootstrap.bundle.js.map",
+      "PackagePath": "staticwebassets\\assets\\vendor\\bootstrap\\js\\bootstrap.bundle.js.map"
+    },
+    {
+      "Id": "D:\\C#\\1\\Portfolio\\src\\Portfolio.Public\\wwwroot\\assets\\vendor\\bootstrap\\js\\bootstrap.bundle.min.js",
+      "PackagePath": "staticwebassets\\assets\\vendor\\bootstrap\\js\\bootstrap.bundle.min.js"
+    },
+    {
+      "Id": "D:\\C#\\1\\Portfolio\\src\\Portfolio.Public\\wwwroot\\assets\\vendor\\bootstrap\\js\\bootstrap.bundle.min.js.map",
+      "PackagePath": "staticwebassets\\assets\\vendor\\bootstrap\\js\\bootstrap.bundle.min.js.map"
+    },
+    {
+      "Id": "D:\\C#\\1\\Portfolio\\src\\Portfolio.Public\\wwwroot\\assets\\vendor\\bootstrap\\js\\bootstrap.esm.js",
+      "PackagePath": "staticwebassets\\assets\\vendor\\bootstrap\\js\\bootstrap.esm.js"
+    },
+    {
+      "Id": "D:\\C#\\1\\Portfolio\\src\\Portfolio.Public\\wwwroot\\assets\\vendor\\bootstrap\\js\\bootstrap.esm.js.map",
+      "PackagePath": "staticwebassets\\assets\\vendor\\bootstrap\\js\\bootstrap.esm.js.map"
+    },
+    {
+      "Id": "D:\\C#\\1\\Portfolio\\src\\Portfolio.Public\\wwwroot\\assets\\vendor\\bootstrap\\js\\bootstrap.esm.min.js",
+      "PackagePath": "staticwebassets\\assets\\vendor\\bootstrap\\js\\bootstrap.esm.min.js"
+    },
+    {
+      "Id": "D:\\C#\\1\\Portfolio\\src\\Portfolio.Public\\wwwroot\\assets\\vendor\\bootstrap\\js\\bootstrap.esm.min.js.map",
+      "PackagePath": "staticwebassets\\assets\\vendor\\bootstrap\\js\\bootstrap.esm.min.js.map"
+    },
+    {
+      "Id": "D:\\C#\\1\\Portfolio\\src\\Portfolio.Public\\wwwroot\\assets\\vendor\\bootstrap\\js\\bootstrap.js",
+      "PackagePath": "staticwebassets\\assets\\vendor\\bootstrap\\js\\bootstrap.js"
+    },
+    {
+      "Id": "D:\\C#\\1\\Portfolio\\src\\Portfolio.Public\\wwwroot\\assets\\vendor\\bootstrap\\js\\bootstrap.js.map",
+      "PackagePath": "staticwebassets\\assets\\vendor\\bootstrap\\js\\bootstrap.js.map"
+    },
+    {
+      "Id": "D:\\C#\\1\\Portfolio\\src\\Portfolio.Public\\wwwroot\\assets\\vendor\\bootstrap\\js\\bootstrap.min.js",
+      "PackagePath": "staticwebassets\\assets\\vendor\\bootstrap\\js\\bootstrap.min.js"
+    },
+    {
+      "Id": "D:\\C#\\1\\Portfolio\\src\\Portfolio.Public\\wwwroot\\assets\\vendor\\bootstrap\\js\\bootstrap.min.js.map",
+      "PackagePath": "staticwebassets\\assets\\vendor\\bootstrap\\js\\bootstrap.min.js.map"
+    },
+    {
+      "Id": "D:\\C#\\1\\Portfolio\\src\\Portfolio.Public\\wwwroot\\assets\\vendor\\glightbox\\css\\glightbox.css",
+      "PackagePath": "staticwebassets\\assets\\vendor\\glightbox\\css\\glightbox.css"
+    },
+    {
+      "Id": "D:\\C#\\1\\Portfolio\\src\\Portfolio.Public\\wwwroot\\assets\\vendor\\glightbox\\css\\glightbox.min.css",
+      "PackagePath": "staticwebassets\\assets\\vendor\\glightbox\\css\\glightbox.min.css"
+    },
+    {
+      "Id": "D:\\C#\\1\\Portfolio\\src\\Portfolio.Public\\wwwroot\\assets\\vendor\\glightbox\\js\\glightbox.js",
+      "PackagePath": "staticwebassets\\assets\\vendor\\glightbox\\js\\glightbox.js"
+    },
+    {
+      "Id": "D:\\C#\\1\\Portfolio\\src\\Portfolio.Public\\wwwroot\\assets\\vendor\\glightbox\\js\\glightbox.min.js",
+      "PackagePath": "staticwebassets\\assets\\vendor\\glightbox\\js\\glightbox.min.js"
+    },
+    {
+      "Id": "D:\\C#\\1\\Portfolio\\src\\Portfolio.Public\\wwwroot\\assets\\vendor\\imagesloaded\\imagesloaded.pkgd.min.js",
+      "PackagePath": "staticwebassets\\assets\\vendor\\imagesloaded\\imagesloaded.pkgd.min.js"
+    },
+    {
+      "Id": "D:\\C#\\1\\Portfolio\\src\\Portfolio.Public\\wwwroot\\assets\\vendor\\isotope-layout\\isotope.pkgd.js",
+      "PackagePath": "staticwebassets\\assets\\vendor\\isotope-layout\\isotope.pkgd.js"
+    },
+    {
+      "Id": "D:\\C#\\1\\Portfolio\\src\\Portfolio.Public\\wwwroot\\assets\\vendor\\isotope-layout\\isotope.pkgd.min.js",
+      "PackagePath": "staticwebassets\\assets\\vendor\\isotope-layout\\isotope.pkgd.min.js"
+    },
+    {
+      "Id": "D:\\C#\\1\\Portfolio\\src\\Portfolio.Public\\wwwroot\\assets\\vendor\\php-email-form\\validate.js",
+      "PackagePath": "staticwebassets\\assets\\vendor\\php-email-form\\validate.js"
+    },
+    {
+      "Id": "D:\\C#\\1\\Portfolio\\src\\Portfolio.Public\\wwwroot\\assets\\vendor\\purecounter\\purecounter_vanilla.js",
+      "PackagePath": "staticwebassets\\assets\\vendor\\purecounter\\purecounter_vanilla.js"
+    },
+    {
+      "Id": "D:\\C#\\1\\Portfolio\\src\\Portfolio.Public\\wwwroot\\assets\\vendor\\purecounter\\purecounter_vanilla.js.map",
+      "PackagePath": "staticwebassets\\assets\\vendor\\purecounter\\purecounter_vanilla.js.map"
+    },
+    {
+      "Id": "D:\\C#\\1\\Portfolio\\src\\Portfolio.Public\\wwwroot\\assets\\vendor\\swiper\\swiper-bundle.min.css",
+      "PackagePath": "staticwebassets\\assets\\vendor\\swiper\\swiper-bundle.min.css"
+    },
+    {
+      "Id": "D:\\C#\\1\\Portfolio\\src\\Portfolio.Public\\wwwroot\\assets\\vendor\\swiper\\swiper-bundle.min.js",
+      "PackagePath": "staticwebassets\\assets\\vendor\\swiper\\swiper-bundle.min.js"
+    },
+    {
+      "Id": "D:\\C#\\1\\Portfolio\\src\\Portfolio.Public\\wwwroot\\assets\\vendor\\swiper\\swiper-bundle.min.js.map",
+      "PackagePath": "staticwebassets\\assets\\vendor\\swiper\\swiper-bundle.min.js.map"
+    },
+    {
+      "Id": "D:\\C#\\1\\Portfolio\\src\\Portfolio.Public\\wwwroot\\assets\\vendor\\typed.js\\typed.cjs",
+      "PackagePath": "staticwebassets\\assets\\vendor\\typed.js\\typed.cjs"
+    },
+    {
+      "Id": "D:\\C#\\1\\Portfolio\\src\\Portfolio.Public\\wwwroot\\assets\\vendor\\typed.js\\typed.cjs.map",
+      "PackagePath": "staticwebassets\\assets\\vendor\\typed.js\\typed.cjs.map"
+    },
+    {
+      "Id": "D:\\C#\\1\\Portfolio\\src\\Portfolio.Public\\wwwroot\\assets\\vendor\\typed.js\\typed.module.js",
+      "PackagePath": "staticwebassets\\assets\\vendor\\typed.js\\typed.module.js"
+    },
+    {
+      "Id": "D:\\C#\\1\\Portfolio\\src\\Portfolio.Public\\wwwroot\\assets\\vendor\\typed.js\\typed.module.js.map",
+      "PackagePath": "staticwebassets\\assets\\vendor\\typed.js\\typed.module.js.map"
+    },
+    {
+      "Id": "D:\\C#\\1\\Portfolio\\src\\Portfolio.Public\\wwwroot\\assets\\vendor\\typed.js\\typed.umd.js",
+      "PackagePath": "staticwebassets\\assets\\vendor\\typed.js\\typed.umd.js"
+    },
+    {
+      "Id": "D:\\C#\\1\\Portfolio\\src\\Portfolio.Public\\wwwroot\\assets\\vendor\\typed.js\\typed.umd.js.map",
+      "PackagePath": "staticwebassets\\assets\\vendor\\typed.js\\typed.umd.js.map"
+    },
+    {
+      "Id": "D:\\C#\\1\\Portfolio\\src\\Portfolio.Public\\wwwroot\\assets\\vendor\\waypoints\\noframework.waypoints.js",
+      "PackagePath": "staticwebassets\\assets\\vendor\\waypoints\\noframework.waypoints.js"
+    },
+    {
+      "Id": "D:\\C#\\1\\Portfolio\\src\\Portfolio.Public\\wwwroot\\background.png",
+      "PackagePath": "staticwebassets\\background.png"
+    },
+    {
+      "Id": "D:\\C#\\1\\Portfolio\\src\\Portfolio.Public\\wwwroot\\exampleJsInterop.js",
+      "PackagePath": "staticwebassets\\exampleJsInterop.js"
+    },
+    {
+      "Id": "D:\\C#\\1\\Portfolio\\src\\Portfolio.Public\\wwwroot\\js\\public-theme.js",
+      "PackagePath": "staticwebassets\\js\\public-theme.js"
+    },
+    {
+      "Id": "obj\\Debug\\net10.0\\staticwebassets\\msbuild.Portfolio.Public.Microsoft.AspNetCore.StaticWebAssetEndpoints.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssetEndpoints.props"
+    },
+    {
+      "Id": "obj\\Debug\\net10.0\\staticwebassets\\msbuild.Portfolio.Public.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    },
+    {
+      "Id": "obj\\Debug\\net10.0\\staticwebassets\\msbuild.build.Portfolio.Public.props",
+      "PackagePath": "build\\Portfolio.Public.props"
+    },
+    {
+      "Id": "obj\\Debug\\net10.0\\staticwebassets\\msbuild.buildMultiTargeting.Portfolio.Public.props",
+      "PackagePath": "buildMultiTargeting\\Portfolio.Public.props"
+    },
+    {
+      "Id": "obj\\Debug\\net10.0\\staticwebassets\\msbuild.buildTransitive.Portfolio.Public.props",
+      "PackagePath": "buildTransitive\\Portfolio.Public.props"
+    }
+  ],
+  "ElementsToRemove": []
+}

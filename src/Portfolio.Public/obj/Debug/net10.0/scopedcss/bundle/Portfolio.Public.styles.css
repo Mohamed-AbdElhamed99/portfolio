@@ -1,0 +1,49 @@
+@import '_content/Portfolio.Shared/Portfolio.Shared.5jvbwuejok.bundle.scp.css';
+
+/* _content/Portfolio.Public/Component1.razor.rz.scp.css */
+.my-component[b-n4ueec1g9b] {
+    border: 2px dashed red;
+    padding: 1em;
+    margin: 1em 0;
+    background-image: url('background.png');
+}
+/* _content/Portfolio.Public/Components/Sections/AboutSection.razor.rz.scp.css */
+.journey-timeline[b-sede3kultm] {
+    background-color: red;
+    max-height: 320px;      /* adjust to match left column height */
+    overflow-y: auto;
+    padding-right: 10px;    /* room for scrollbar */
+}
+
+/* optional: nicer scrollbar */
+.journey-timeline[b-sede3kultm]::-webkit-scrollbar {
+    width: 6px;
+}
+.journey-timeline[b-sede3kultm]::-webkit-scrollbar-thumb {
+    background: rgba(0, 0, 0, 0.2);
+    border-radius: 3px;
+}
+.journey-timeline[b-sede3kultm]::-webkit-scrollbar-track {
+    background: transparent;
+}
+/* _content/Portfolio.Public/Layouts/PublicLayout.razor.rz.scp.css */
+#blazor-error-ui[b-e68a8n0fek] {
+    color-scheme: light only;
+    background: lightyellow;
+    bottom: 0;
+    box-shadow: 0 -1px 2px rgba(0, 0, 0, 0.2);
+    box-sizing: border-box;
+    display: none;
+    left: 0;
+    padding: 0.6rem 1.25rem 0.7rem 1.25rem;
+    position: fixed;
+    width: 100%;
+    z-index: 1000;
+}
+
+    #blazor-error-ui .dismiss[b-e68a8n0fek] {
+        cursor: pointer;
+        position: absolute;
+        right: 0.75rem;
+        top: 0.5rem;
+    }

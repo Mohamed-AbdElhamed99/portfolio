@@ -1,0 +1,15 @@
+D:\C#\1\Portfolio\src\Portfolio.Application\bin\Debug\net10.0\Portfolio.Application.deps.json
+D:\C#\1\Portfolio\src\Portfolio.Application\bin\Debug\net10.0\Portfolio.Application.dll
+D:\C#\1\Portfolio\src\Portfolio.Application\bin\Debug\net10.0\Portfolio.Application.pdb
+D:\C#\1\Portfolio\src\Portfolio.Application\bin\Debug\net10.0\Portfolio.Domain.dll
+D:\C#\1\Portfolio\src\Portfolio.Application\bin\Debug\net10.0\Portfolio.Domain.pdb
+D:\C#\1\Portfolio\src\Portfolio.Application\obj\Debug\net10.0\Portfolio.Application.csproj.AssemblyReference.cache
+D:\C#\1\Portfolio\src\Portfolio.Application\obj\Debug\net10.0\Portfolio.Application.GeneratedMSBuildEditorConfig.editorconfig
+D:\C#\1\Portfolio\src\Portfolio.Application\obj\Debug\net10.0\Portfolio.Application.AssemblyInfoInputs.cache
+D:\C#\1\Portfolio\src\Portfolio.Application\obj\Debug\net10.0\Portfolio.Application.AssemblyInfo.cs
+D:\C#\1\Portfolio\src\Portfolio.Application\obj\Debug\net10.0\Portfolio.Application.csproj.CoreCompileInputs.cache
+D:\C#\1\Portfolio\src\Portfolio.Application\obj\Debug\net10.0\Portfoli.B086831A.Up2Date
+D:\C#\1\Portfolio\src\Portfolio.Application\obj\Debug\net10.0\Portfolio.Application.dll
+D:\C#\1\Portfolio\src\Portfolio.Application\obj\Debug\net10.0\refint\Portfolio.Application.dll
+D:\C#\1\Portfolio\src\Portfolio.Application\obj\Debug\net10.0\Portfolio.Application.pdb
+D:\C#\1\Portfolio\src\Portfolio.Application\obj\Debug\net10.0\ref\Portfolio.Application.dll

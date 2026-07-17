@@ -1,0 +1,11 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/Portfolio.Admin/Portfolio.Admin.csproj" />
+    <Project Path="src/Portfolio.Application/Portfolio.Application.csproj" />
+    <Project Path="src/Portfolio.Domain/Portfolio.Domain.csproj" />
+    <Project Path="src/Portfolio.Infrastructure/Portfolio.Infrastructure.csproj" />
+    <Project Path="src/Portfolio.Public/Portfolio.Public.csproj" />
+    <Project Path="src/Portfolio.Shared/Portfolio.Shared.csproj" />
+    <Project Path="src/Portfolio.Web/Portfolio.Web.csproj" />
+  </Folder>
+</Solution>

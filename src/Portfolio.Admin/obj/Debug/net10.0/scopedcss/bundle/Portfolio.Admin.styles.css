@@ -1,0 +1,9 @@
+@import '_content/Portfolio.Shared/Portfolio.Shared.5jvbwuejok.bundle.scp.css';
+
+/* _content/Portfolio.Admin/Component1.razor.rz.scp.css */
+.my-component[b-qyu1z61rw2] {
+    border: 2px dashed red;
+    padding: 1em;
+    margin: 1em 0;
+    background-image: url('background.png');
+}

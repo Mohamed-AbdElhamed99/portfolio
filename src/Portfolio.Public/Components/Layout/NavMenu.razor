@@ -1,0 +1,44 @@
+<header id="header" class="header d-flex align-items-center fixed-top">
+    <div class="container-fluid position-relative d-flex align-items-center justify-content-between">
+
+        <a href="/" class="logo d-flex align-items-center"></a>
+
+        <nav id="navmenu" class="navmenu">
+            <div class="profile-img">
+                <img src="/uploads/profile/profile-image.jpg" alt="" class="img-fluid rounded-circle" width="144"
+                    height="144">
+            </div>
+
+            <a href="/" class="logo d-flex align-items-center justify-content-center">
+                <h1 class="sitename">@SiteName</h1>
+            </a>
+
+            <SocialLinks Class="text-center" />
+
+            <ul>
+                @foreach (var item in NavItems)
+                {
+                    <li><a href="@item.Href">@item.Label</a></li>
+                }
+                <li><a href="/starter-page">Starter Page</a></li>
+            </ul>
+            <i class="mobile-nav-toggle d-xl-none bi bi-list"></i>
+        </nav>
+    </div>
+</header>
+
+@code {
+    private const string SiteName = "Mohamed Abdelhamed";
+
+    private record NavItem(string Label, string Href);
+
+    private static readonly NavItem[] NavItems =
+    [
+    new("Home", "/#hero"),
+    new("About", "/#about"),
+    new("Resume", "/#resume"),
+    new("Portfolio", "/#portfolio"),
+    new("Services", "/#services"),
+    new("Contact", "/#contact"),
+    ];
+}

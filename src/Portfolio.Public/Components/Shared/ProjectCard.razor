@@ -1,0 +1,28 @@
+@* Components/Shared/Public/ProjectCard.razor *@
+<div class="col-xl-3 col-lg-4 col-md-6 portfolio-item">
+    <article class="portfolio-entry">
+        <figure class="entry-image">
+            <img src="@(Project.CoverImage ?? "/assets/img/portfolio/portfolio-1.webp")" class="img-fluid"
+                alt="@Project.Title" loading="lazy">
+            <div class="entry-overlay">
+                <div class="overlay-content">
+                    <div class="entry-meta">@Project.Category?.Name</div>
+                    <h3 class="entry-title">@Project.Title</h3>
+                    <div class="entry-links">
+                        <a href="@(Project.CoverImage ?? "/assets/img/portfolio/portfolio-1.webp")" class="glightbox"
+                            data-gallery="portfolio-gallery-@Project.Id">
+                            <i class="bi bi-arrows-angle-expand"></i>
+                        </a>
+                        <a href="/portfolio/@Project.Slug">
+                            <i class="bi bi-arrow-right"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </figure>
+    </article>
+</div>
+
+@code {
+    [Parameter, EditorRequired] public Project Project { get; set; } = default!;
+}

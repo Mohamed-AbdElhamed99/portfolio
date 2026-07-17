@@ -1,0 +1,49 @@
+@* Components/Shared/Public/PortfolioGrid.razor *@
+<section id="portfolio" class="portfolio section">
+
+    <div class="container section-title">
+        <h2>Portfolio</h2>
+        <p>A selection of projects across design, development, and delivery</p>
+    </div>
+
+    <div class="container-fluid" data-aos="fade-up" data-aos-delay="100">
+
+        <div class="isotope-layout">
+
+            <ul class="portfolio-filters">
+                <li class="@(ActiveCategoryId is null ? "filter-active" : null)" @onclick="() => SetFilter(null)">
+                    <i class="bi bi-grid-3x3"></i> All Projects
+                </li>
+                @foreach (var category in Categories)
+                {
+                    <li class="@(ActiveCategoryId == category.Id ? "filter-active" : null)"
+                        @onclick="() => SetFilter(category.Id)">
+                        @category.Name
+                    </li>
+                }
+            </ul>
+
+            <div class="row g-4">
+                @foreach (var project in FilteredProjects)
+                {
+                    <ProjectCard Project="project" />
+                }
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+@code {
+    [Parameter, EditorRequired] public List<Project> Projects { get; set; } = new();
+    [Parameter, EditorRequired] public List<PortfolioCategory> Categories { get; set; } = new();
+
+    private int? ActiveCategoryId;
+
+    private IEnumerable<Project> FilteredProjects =>
+        ActiveCategoryId is null ? Projects : Projects.Where(p => p.CategoryId == ActiveCategoryId);
+
+    private void SetFilter(int? categoryId) => ActiveCategoryId = categoryId;
+}
